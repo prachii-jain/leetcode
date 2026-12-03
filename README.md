@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/prachii-jain/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0728-self-dividing-numbers](https://github.com/prachii-jain/leetcode/tree/master/0728-self-dividing-numbers) |
 ## Simulation
 |  |
 | ------- |
