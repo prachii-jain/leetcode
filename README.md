@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/prachii-jain/leetcode/tree/master/0015-3sum) |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/prachii-jain/leetcode/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/prachii-jain/leetcode/tree/master/0051-n-queens) |
 | [0084-largest-rectangle-in-histogram](https://github.com/prachii-jain/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prachii-jain/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/prachii-jain/leetcode/tree/master/0205-isomorphic-strings) |
 | [0349-intersection-of-two-arrays](https://github.com/prachii-jain/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/prachii-jain/leetcode/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/prachii-jain/leetcode/tree/master/0051-n-queens) |
 | [0131-palindrome-partitioning](https://github.com/prachii-jain/leetcode/tree/master/0131-palindrome-partitioning) |
@@ -97,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/prachii-jain/leetcode/tree/master/0051-n-queens) |
 ## Sliding Window
 |  |
@@ -139,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/prachii-jain/leetcode/tree/master/0085-maximal-rectangle) |
 ## Linked List
 |  |
@@ -157,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/prachii-jain/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
