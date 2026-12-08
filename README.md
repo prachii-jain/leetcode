@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/prachii-jain/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1122-relative-sort-array](https://github.com/prachii-jain/leetcode/tree/master/1122-relative-sort-array) |
 | [1539-kth-missing-positive-number](https://github.com/prachii-jain/leetcode/tree/master/1539-kth-missing-positive-number) |
+| [2256-minimum-average-difference](https://github.com/prachii-jain/leetcode/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/prachii-jain/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/prachii-jain/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Divide and Conquer
@@ -166,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/prachii-jain/leetcode/tree/master/0037-sudoku-solver) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/prachii-jain/leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
